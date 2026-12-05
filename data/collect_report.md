@@ -1,8 +1,8 @@
 # Collector report
 
-Run: 2026-12-04T20:03:53+00:00
+Run: 2026-12-05T05:08:06+00:00
 
-- New: 0  |  Changed: 0  |  Unchanged: 711  |  Removed: 0
+- New: 0  |  Changed: 2  |  Unchanged: 708  |  Removed: 0
 
 ## Items by category
 
@@ -10,7 +10,7 @@ Run: 2026-12-04T20:03:53+00:00
 - news: 150
 - other: 69
 - admission: 59
-- jobs: 57
+- jobs: 56
 - phd_defense: 49
 - administration: 31
 - tender: 24
@@ -51,7 +51,7 @@ Run: 2026-12-04T20:03:53+00:00
 - https://news.awkum.edu.pk/2026/06/pre-bid-meeting-minutes-and-revised.html
 - https://news.awkum.edu.pk/2026/04/faculty-recruitment-announcement.html
 
-## Items with very little text (154) - probably image-based, need a look
+## Items with very little text (153) - probably image-based, need a look
 
 - https://awkum.edu.pk/awkum-research-journals/research-databases/ (100 chars)
 - https://awkum.edu.pk/faculties-colleges/colleges/ (0 chars)
