@@ -1,15 +1,15 @@
 # Collector report
 
-Run: 2026-12-05T05:08:06+00:00
+Run: 2026-12-05T14:53:29+00:00
 
-- New: 0  |  Changed: 2  |  Unchanged: 708  |  Removed: 0
+- New: 2  |  Changed: 4  |  Unchanged: 705  |  Removed: 1
 
 ## Items by category
 
 - department: 221
 - news: 150
 - other: 69
-- admission: 59
+- admission: 60
 - jobs: 56
 - phd_defense: 49
 - administration: 31
