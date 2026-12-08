@@ -1,8 +1,8 @@
 # Collector report
 
-Run: 2026-12-08T05:53:53+00:00
+Run: 2026-12-08T17:25:54+00:00
 
-- New: 0  |  Changed: 2  |  Unchanged: 708  |  Removed: 0
+- New: 2  |  Changed: 3  |  Unchanged: 707  |  Removed: 0
 
 ## Items by category
 
@@ -10,12 +10,12 @@ Run: 2026-12-08T05:53:53+00:00
 - news: 149
 - other: 69
 - admission: 60
-- jobs: 56
+- jobs: 57
 - phd_defense: 49
 - administration: 31
 - tender: 24
 - hostel: 17
-- exam_result: 10
+- exam_result: 11
 - academics: 9
 - about: 6
 - merit_list: 4
