@@ -1,8 +1,8 @@
 # Collector report
 
-Run: 2026-12-08T17:25:54+00:00
+Run: 2026-12-09T03:02:03+00:00
 
-- New: 2  |  Changed: 3  |  Unchanged: 707  |  Removed: 0
+- New: 0  |  Changed: 3  |  Unchanged: 709  |  Removed: 0
 
 ## Items by category
 
