@@ -1,8 +1,8 @@
 # Collector report
 
-Run: 2026-12-14T02:53:37+00:00
+Run: 2026-12-14T23:52:36+00:00
 
-- New: 0  |  Changed: 2  |  Unchanged: 714  |  Removed: 0
+- New: 1  |  Changed: 3  |  Unchanged: 713  |  Removed: 0
 
 ## Items by category
 
@@ -19,7 +19,7 @@ Run: 2026-12-14T02:53:37+00:00
 - academics: 9
 - about: 6
 - merit_list: 4
-- scholarship: 2
+- scholarship: 3
 - home: 1
 - fee: 1
 - contact: 1
