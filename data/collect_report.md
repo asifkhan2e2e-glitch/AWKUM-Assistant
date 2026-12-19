@@ -1,15 +1,15 @@
 # Collector report
 
-Run: 2026-12-18T21:25:46+00:00
+Run: 2026-12-19T03:01:42+00:00
 
-- New: 0  |  Changed: 0  |  Unchanged: 367  |  Removed: 0
+- New: 0  |  Changed: 2  |  Unchanged: 364  |  Removed: 0
 
 ## Items by category
 
 - news: 153
 - jobs: 57
 - phd_defense: 50
-- admission: 46
+- admission: 45
 - tender: 26
 - hostel: 17
 - exam_result: 12
