@@ -1,8 +1,8 @@
 # Collector report
 
-Run: 2026-12-19T20:41:52+00:00
+Run: 2026-12-20T02:47:12+00:00
 
-- New: 0  |  Changed: 0  |  Unchanged: 720  |  Removed: 0
+- New: 0  |  Changed: 2  |  Unchanged: 717  |  Removed: 0
 
 ## Items by category
 
@@ -15,7 +15,7 @@ Run: 2026-12-19T20:41:52+00:00
 - administration: 31
 - tender: 26
 - hostel: 17
-- exam_result: 12
+- exam_result: 11
 - academics: 9
 - about: 6
 - merit_list: 4
@@ -51,7 +51,7 @@ Run: 2026-12-19T20:41:52+00:00
 - https://news.awkum.edu.pk/2026/06/pre-bid-meeting-minutes-and-revised.html
 - https://news.awkum.edu.pk/2026/04/faculty-recruitment-announcement.html
 
-## Items with very little text (152) - probably image-based, need a look
+## Items with very little text (151) - probably image-based, need a look
 
 - https://awkum.edu.pk/awkum-research-journals/research-databases/ (100 chars)
 - https://awkum.edu.pk/faculties-colleges/colleges/ (0 chars)
