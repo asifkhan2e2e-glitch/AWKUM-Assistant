@@ -1,8 +1,8 @@
 # Collector report
 
-Run: 2026-12-30T04:05:22+00:00
+Run: 2026-12-30T13:22:51+00:00
 
-- New: 0  |  Changed: 2  |  Unchanged: 717  |  Removed: 0
+- New: 1  |  Changed: 3  |  Unchanged: 716  |  Removed: 0
 
 ## Items by category
 
@@ -11,7 +11,7 @@ Run: 2026-12-30T04:05:22+00:00
 - other: 69
 - admission: 59
 - jobs: 56
-- phd_defense: 50
+- phd_defense: 51
 - administration: 31
 - tender: 27
 - hostel: 17
@@ -51,7 +51,7 @@ Run: 2026-12-30T04:05:22+00:00
 - https://news.awkum.edu.pk/2026/06/pre-bid-meeting-minutes-and-revised.html
 - https://news.awkum.edu.pk/2026/04/faculty-recruitment-announcement.html
 
-## Items with very little text (149) - probably image-based, need a look
+## Items with very little text (150) - probably image-based, need a look
 
 - https://awkum.edu.pk/awkum-research-journals/research-databases/ (100 chars)
 - https://awkum.edu.pk/faculties-colleges/colleges/ (0 chars)
@@ -63,6 +63,7 @@ Run: 2026-12-30T04:05:22+00:00
 - https://awkum.edu.pk/friday-as-working-day/ (0 chars)
 - https://awkum.edu.pk/vc-charge-assumption/ (21 chars)
 - https://awkum.edu.pk/professor-dr-zahoor-ul-haq-appointed-as-vice-chancellor-awkum-for-the-period-of-three-years/ (0 chars)
+- https://news.awkum.edu.pk/2026/12/open-public-defense-of-phd-dissertation_0637067447.html (0 chars)
 - https://news.awkum.edu.pk/2026/12/revised-tender-notice-for-installation.html (131 chars)
 - https://news.awkum.edu.pk/2026/12/open-public-defense-of-phd-dissertation.html (0 chars)
 - https://news.awkum.edu.pk/2026/11/public-notice-regarding-ehsaas.html (0 chars)
@@ -132,4 +133,3 @@ Run: 2026-12-30T04:05:22+00:00
 - https://news.awkum.edu.pk/2026/04/open-public-defense-of-phd-dissertation.html (0 chars)
 - https://news.awkum.edu.pk/2026/04/office-order-regarding-transferposting.html (0 chars)
 - https://news.awkum.edu.pk/2026/03/notification-from-office-of-registrar.html (0 chars)
-- https://news.awkum.edu.pk/2026/03/notification-for-office-of-registrar.html (0 chars)
