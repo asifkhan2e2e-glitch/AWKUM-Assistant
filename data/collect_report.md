@@ -1,13 +1,13 @@
 # Collector report
 
-Run: 2026-12-31T04:16:27+00:00
+Run: 2026-12-31T13:39:15+00:00
 
-- New: 0  |  Changed: 2  |  Unchanged: 718  |  Removed: 0
+- New: 1  |  Changed: 3  |  Unchanged: 717  |  Removed: 0
 
 ## Items by category
 
 - department: 221
-- news: 153
+- news: 154
 - other: 69
 - admission: 59
 - jobs: 56
